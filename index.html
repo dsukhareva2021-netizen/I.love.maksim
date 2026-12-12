@@ -5,39 +5,99 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Для тебя ❤️</title>
     <link rel="stylesheet" href="style.css">
-    <!-- Подключаем красивые шрифты -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
 </head>
 <body>
 
+    <!-- Анимация падающих сердечек -->
+    <div class="hearts">
+        <span>❤</span><span>❤</span><span>❤</span><span>❤</span><span>❤</span>
+        <span>❤</span><span>❤</span><span>❤</span><span>❤</span><span>❤</span>
+    </div>
+
     <div class="container">
-        <!-- Заголовок -->
         <header>
-            <h1>Я люблю тебя, Максим</h1>
-            <p class="subtitle">Мой самый родной и любимый человек</p>
+            <h1>Я люблю тебя, Максюшенька</h1>
+            <p class="subtitle">Мой самый родной и любимый мальчик</p>
         </header>
 
-        <!-- Блок с фото (пока пустой, фото добавим позже) -->
-        <section class="gallery">
-            <div class="photo-card">
-                <img src="images/photo1.jpg" alt="Наше фото 1">
-                <p>Наше самое счастливое мгновение ✨</p>
-            </div>
-            <div class="photo-card">
-                <img src="images/photo2.jpg" alt="Наше фото 2">
-                <p>Твой смех, который я обожаю</p>
+        <!-- ОТЧЕТ ОТНОШЕНИЙ (Статистика) -->
+        <section class="stats-report">
+            <h2>Наш отчет в цифрах</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number">309</span>
+                    <p>Дней вместе</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">∞</span>
+                    <p>Объятий</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">100%</span>
+                    <p>Твоей улыбкой</p>
+                </div>
             </div>
         </section>
 
-        <!-- Письмо -->
+        <!-- ТАЙМЛАЙН (История) -->
+        <section class="timeline">
+            <h2>Наша история</h2>
+            
+            <div class="timeline-item">
+                <div class="timeline-date">6 октября 2025</div>
+                <div class="timeline-content">
+                    <h3>Наша первая встреча</h3>
+                    <p>Тот самый день, когда всё началось. Я до сих пор помню, как ты на меня посмотрел.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-date">30 января 2026</div>
+                <div class="timeline-content">
+                    <h3>Наше первое свидание</h3>
+                    <p>Прогулка, о которой я вспоминаю с улыбкой.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-date">Сегодня</div>
+                <div class="timeline-content">
+                    <h3>Каждый день</h3>
+                    <p>Я счастлива, что могу просыпаться и засыпать с мыслями о тебе.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ГАЛЕРЕЯ -->
+        <section class="gallery">
+            <h2>Наши моменты</h2>
+            <div class="photo-row">
+                <div class="photo-card">
+                    <img src="images/photo1.jpg" alt="Наше фото 1">
+                </div>
+                <div class="photo-card">
+                    <img src="images/photo2.jpg" alt="Наше фото 2">
+                </div>
+            </div>
+        </section>
+
+        <!-- ИНТЕРАКТИВНАЯ КНОПКА (Секретик) -->
+        <section class="secret-section">
+            <p>У меня для тебя кое-что есть...</p>
+            <button onclick="document.getElementById('secret-message').style.display='block'; this.style.display='none';">Нажми на меня 💌</button>
+            <div id="secret-message" style="display: none;">
+                <h3>Ты моя соска<3. Спасибо, что ты рядом!</h3>
+            </div>
+        </section>
+
+        <!-- ПИСЬМО -->
         <section class="letter">
             <h2>Моё послание тебе</h2>
-            <p>Здесь ты можешь написать самые теплые слова. Расскажи, как сильно ты его ценишь, за что любишь и как счастлива, что он рядом.</p>
-            <p>Каждый день с тобой — это подарок. Спасибо, что ты есть.</p>
-            <p class="signature">Твоя [Твоё Имя]</p>
+            <p>Я люблю все в тебе. Твои голубенькие глазки, тви щечки, ручки, ножки. Ты лучшее что было у меня. Сладкий мой максисюлечка кисюлечка</p>
+            <p class="signature">Твоя Дашушуличка</p>
         </section>
 
-        <!-- Подвал -->
         <footer>
             <p>Сделано с любовью ❤️</p>
         </footer>
