@@ -1,0 +1,93 @@
+/* Сброс стандартных отступов */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff0f5; /* Нежно-розовый фон */
+    color: #4a3b42; /* Темно-шоколадный текст */
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Заголовки */
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: #d16ba5; /* Розовый акцент */
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    font-weight: 300;
+    margin-bottom: 50px;
+}
+
+/* Галерея */
+.gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.photo-card img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(209, 107, 165, 0.2); /* Мягкая тень */
+    transition: transform 0.3s ease;
+}
+
+.photo-card img:hover {
+    transform: scale(1.02); /* Легкое увеличение при наведении */
+}
+
+.photo-card p {
+    margin-top: 15px;
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+/* Письмо */
+.letter {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 50px;
+}
+
+.letter h2 {
+    font-family: 'Playfair Display', serif;
+    color: #d16ba5;
+    margin-bottom: 20px;
+}
+
+.letter p {
+    margin-bottom: 15px;
+}
+
+.signature {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    font-style: italic;
+    margin-top: 30px;
+    color: #d16ba5;
+}
+
+/* Подвал */
+footer {
+    font-size: 0.8rem;
+    color: #999;
+}
